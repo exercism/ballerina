@@ -151,6 +151,21 @@
         ]
       },
       {
+        "slug": "service-invocation-old",
+        "name": "Service Invocation (Old)",
+        "uuid": "8f7df81e-a7fe-4f99-838e-891c1e90b51a",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 1,
+        "status": "deprecated",
+        "topics": [
+          "http",
+          "log",
+          "services",
+          "strings"
+        ]
+      },
+      {
         "slug": "basics-transformation-csv",
         "name": "CSV Fuel Allowance",
         "uuid": "2db20b1d-b4b2-49eb-b6e1-0d914636df7b",

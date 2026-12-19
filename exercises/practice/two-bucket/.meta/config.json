@@ -13,7 +13,8 @@
       "tests/two_bucket_test.bal"
     ],
     "example": [
-      ".meta/reference/two_bucket.bal"
+      ".meta/reference/two_bucket.bal",
+      ".meta/reference/bucket.bal"
     ],
     "editor": [
       "two_bucket_types.bal"
